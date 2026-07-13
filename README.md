@@ -1,4 +1,4 @@
-Hi 👋, I'm Daniil Rozhkov. I am a System Analyst specializing in robust system architecture and data modeling, supercharged by advanced AI engineering. Besides, I orchestrate autonomous multi-agent systems and AFK automation pipelines[span_0](start_span)[span_0](end_span). Logic and architecture over raw syntax, isn't it?
+Hi 👋, I'm Daniil Rozhkov. I am a System Analyst specializing in robust system architecture and data modeling, supercharged by advanced AI engineering. Besides, I orchestrate autonomous multi-agent systems and AFK automation pipelines.Logic and architecture over raw syntax, isn't it?
 
 💫 About Me:
 
