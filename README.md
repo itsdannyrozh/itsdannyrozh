@@ -3,7 +3,6 @@ Hi 👋, I'm Daniil Rozhkov. I am a System Analyst specializing in robust system
 💫 About Me:
 
 📐 Architecture who loves turning chaotic business requirements into structured digital systems.
-🌱 I’m building secure workflows and automated pipelines using OpenAI Codex, Claude Code, and Google Antigravity 2.0.
 🧠 Managing my digital second brain in Obsidian to map out complex process decompositions and system logic.
 👯 I’m open to collaborating on building secure AI-driven products, data design, or complex workflow automation.
 📫 How to reach me: itsdaniilrozhkov@gmail.com
